@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.50",
+  "short_grass": {
+    "sound": "grass",
+    "textures": "dense_grass_blade",
+    "carried_textures": "dense_grass_blade"
+  },
+  "grass": {
+    "sound": "grass",
+    "textures": "dense_grass_blade",
+    "carried_textures": "dense_grass_blade"
+  },
+  "tallgrass": {
+    "sound": "grass",
+    "textures": "dense_grass_blade",
+    "carried_textures": "dense_grass_blade"
+  },
+  "fern": {
+    "sound": "grass",
+    "textures": "dense_grass_blade",
+    "carried_textures": "dense_grass_blade"
+  },
+  "densegrass:meadow_turf": {
+    "sound": "grass",
+    "textures": "dense_grass_blade",
+    "carried_textures": "dense_grass_blade"
+  }
+}
