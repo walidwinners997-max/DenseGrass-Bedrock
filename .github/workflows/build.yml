@@ -16,10 +16,10 @@ jobs:
           python-version: '3.11'
       - name: Install Pillow
         run: pip install pillow
-      - name: Generate Silky 128x256 Grass Texture & Package .mcaddon
+      - name: Generate Silky 128x256 Grass Texture & Package .mcpack
         run: python3 build_pack.py
-      - name: Upload MCADDON Artifact
+      - name: Upload MCPACK Artifacts
         uses: actions/upload-artifact@v4
         with:
           name: DenseGrass-Bedrock-v1.0
-          path: dist/DenseGrass-Bedrock-v1.0.mcaddon
+          path: dist/*.mcpack
