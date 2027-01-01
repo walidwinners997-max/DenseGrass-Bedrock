@@ -1,0 +1,16 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:single_block_feature": {
+    "description": {
+      "identifier": "densegrass:dense_meadow_feature"
+    },
+    "places_block": "densegrass:meadow_turf",
+    "enforce_placement_rules": true,
+    "enforce_survivability_rules": true,
+    "may_replace": [
+      "minecraft:air",
+      "minecraft:short_grass",
+      "minecraft:tallgrass"
+    ]
+  }
+}
