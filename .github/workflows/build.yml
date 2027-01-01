@@ -1,0 +1,25 @@
+name: Build DenseGrass Bedrock
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Pillow
+        run: pip install pillow
+      - name: Generate Silky 128x256 Grass Texture & Package .mcaddon
+        run: python3 build_pack.py
+      - name: Upload MCADDON Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: DenseGrass-Bedrock-v1.0
+          path: dist/DenseGrass-Bedrock-v1.0.mcaddon
