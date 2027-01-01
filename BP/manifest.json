@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Dense Grass Bedrock BP v1.0",
+    "description": "Natural dense meadow grass generation across grass blocks. By LemonSs.",
+    "uuid": "8f3c91a2-4b1e-4d8a-9c21-7e5a0b3d2201",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 50]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "8f3c91a2-4b1e-4d8a-9c21-7e5a0b3d2202",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "8f3c91a2-4b1e-4d8a-9c21-7e5a0b3d1101",
+      "version": [1, 0, 0]
+    }
+  ]
+}
