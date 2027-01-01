@@ -17,7 +17,6 @@ feather = 2.5
 for y in range(H):
     t = 1.0 - (y / float(H - 1))
     half_w = max_half * math.pow(max(0.0, 1.0 - t), 1.15)
-    # Grayscale brightness calibrated for Minecraft Bedrock grass biome tinting
     lum = int(235 + 20 * t)
     for x in range(W):
         dist = abs(x - cx)
@@ -28,11 +27,13 @@ for y in range(H):
 
 img.save("RP/textures/blocks/dense_grass_blade.png")
 
-with zipfile.ZipFile("dist/DenseGrass-Bedrock-v1.0.mcaddon", "w", zipfile.ZIP_DEFLATED) as zf:
-    for folder in ["RP", "BP"]:
+def pack_folder(folder, out_name):
+    with zipfile.ZipFile(out_name, "w", zipfile.ZIP_DEFLATED) as zf:
         for root, _, files in os.walk(folder):
             for f in files:
                 full_path = os.path.join(root, f)
-                zf.write(full_path, full_path)
+                rel_path = os.path.relpath(full_path, folder)
+                zf.write(full_path, rel_path)
 
-print("Built dist/DenseGrass-Bedrock-v1.0.mcaddon successfully!")
+pack_folder("RP", "dist/DenseGrass-RP.mcpack")
+pack_folder("BP", "dist/DenseGrass-BP.mcpack")
